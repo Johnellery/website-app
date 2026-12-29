@@ -1,0 +1,3 @@
+<resources>
+    <string name="autotype_desc">Types the customer name into the search box. It checks which app is in front to hide the buttons, and, only if you turn it on, taps the matching search result. It stores and sends nothing from the screen.</string>
+</resources>
